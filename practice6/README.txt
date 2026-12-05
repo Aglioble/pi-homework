@@ -1,0 +1,4 @@
+- 负责模块 评论数据导入与清洗
+- 产出 `apps/p6` 14 个文件 1048 行
+- PR 链接 [https://github.com/liushuchang1/pi-hunnu-2026/pull/7](https://github.com/liushuchang1/pi-hunnu-2026/pull/7)
+- 关键数据 104 条评论 18 款商品 平均 3.9904 21 个测试通过
